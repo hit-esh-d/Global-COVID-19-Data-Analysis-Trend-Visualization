@@ -104,7 +104,7 @@ The project generates multiple plots:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/covid-analysis.git
+git clone https://github.com/hit-esh-d/Global-COVID-19-Data-Analysis-Trend-Visualization.git
 cd covid-analysis
 ```
 
